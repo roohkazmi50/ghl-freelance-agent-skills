@@ -49,6 +49,10 @@ These skills are my own adaptations. They borrow ideas, structure and rules from
 - [yiming-AI-lab/upwork-proposal-workflow](https://github.com/yiming-AI-lab/upwork-proposal-workflow): lead screening ideas.
 - [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy): optional job-board scraper mentioned in the lead hunt.
 
+## More from me
+
+- [personal-brand-engine-skills](https://github.com/roohkazmi50/personal-brand-engine-skills): 6 Claude skills that turn your real work into posts, video scripts, carousels and a consistent LinkedIn, portfolio and resume.
+
 ## About me
 
 I'm Syed Hussain Raza Kazmi (Rooh). I build GoHighLevel systems that turn leads into booked, confirmed appointments.
